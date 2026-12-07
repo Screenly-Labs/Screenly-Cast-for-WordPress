@@ -56,13 +56,13 @@
     "lint:prose": "bun run bin/check-prose.ts"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
+    "@biomejs/biome": "^2.6.10",
     "@csstools/postcss-cascade-layers": "^6.0.2",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "@screenly-labs/signage-kit": "github:Screenly-Labs/signage-kit#2026.8.4",
     "@tailwindcss/cli": "^4.3.5",
     "@types/bun": "^1.4.5",
-    "@wordpress/env": "^12.2.0",
+    "@wordpress/env": "^12.3.0",
     "browserslist": "^4.29.6",
     "esbuild": "^0.28.2",
     "lightningcss": "^1.33.0",
